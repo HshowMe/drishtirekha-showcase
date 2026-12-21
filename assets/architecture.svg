@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="752" viewBox="0 0 680 320" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57606A"/></marker>
+<marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00A86B"/></marker>
+</defs>
+<rect width="680" height="320" fill="#FFFFFF"/>
+<rect x="3" y="3" width="674" height="314" rx="10" fill="#F6F8FA" stroke="#D0D7DE"/>
+<text x="16" y="22" font-size="11.5" font-weight="700" fill="#1F2328">Camera tracking mode: data path, in order</text>
+<g transform="translate(0,20)">
+<rect x="8" y="14" width="196" height="234" rx="10" fill="#fff" stroke="#D0D7DE"/>
+<rect x="8" y="14" width="196" height="5" rx="2" fill="#00A86B"/>
+<text x="20" y="40" font-size="12.5" font-weight="700" fill="#1F2328">Expo app (React Native)</text>
+<g font-size="9.3" fill="#1F2328">
+<rect x="20" y="52" width="172" height="34" rx="6" fill="#F6F8FA" stroke="#D0D7DE"/><text x="28" y="66">Screens: Calibration, Home,</text><text x="28" y="79">Phrases, Emergency, Settings</text>
+<rect x="20" y="92" width="172" height="22" rx="6" fill="#F6F8FA" stroke="#D0D7DE"/><text x="28" y="107">EyeTrackingContext: gaze, blink, dwell</text>
+<rect x="20" y="120" width="172" height="22" rx="6" fill="#F6F8FA" stroke="#D0D7DE"/><text x="28" y="135">GazeIndicator + gaze-aware buttons</text>
+<rect x="20" y="148" width="172" height="22" rx="6" fill="#F6F8FA" stroke="#D0D7DE"/><text x="28" y="163">expo-speech · AsyncStorage</text>
+<rect x="20" y="176" width="172" height="22" rx="6" fill="#EAF8F2" stroke="#9FD9BF"/><text x="28" y="191">EyeTrackingCamera (hosts WebView)</text>
+</g>
+<rect x="262" y="14" width="190" height="86" rx="10" fill="#fff" stroke="#D0D7DE"/>
+<rect x="262" y="14" width="190" height="5" rx="2" fill="#57606A"/>
+<text x="274" y="40" font-size="12.5" font-weight="700" fill="#1F2328">Express server</text>
+<g font-size="10" fill="#1F2328"><text x="274" y="59">GET /eyetracker → tracker HTML</text>
+<text x="274" y="74">Must be reachable over HTTPS</text><text x="274" y="89">every time camera mode starts</text></g>
+<rect x="262" y="136" width="190" height="112" rx="10" fill="#EAF8F2" stroke="#9FD9BF"/>
+<rect x="262" y="136" width="190" height="5" rx="2" fill="#00A86B"/>
+<text x="274" y="161" font-size="12.5" font-weight="700" fill="#1F2328">Hidden WebView tracker</text>
+<g font-size="10" fill="#1F2328"><text x="274" y="180">Front camera stream, 480×640</text>
+<text x="274" y="195">Face Mesh → 3D gaze → screen point</text><text x="274" y="210">EAR blink detector</text>
+<text x="274" y="225">tracking.js fallback</text><text x="274" y="240" fill="#59636E">runs scripts from the CDN</text></g>
+<rect x="510" y="136" width="162" height="112" rx="10" fill="#fff" stroke="#D0D7DE"/>
+<rect x="510" y="136" width="162" height="5" rx="2" fill="#9575CD"/>
+<text x="522" y="161" font-size="12.5" font-weight="700" fill="#1F2328">jsDelivr CDN</text>
+<g font-size="10" fill="#1F2328"><text x="522" y="180">MediaPipe Face Mesh</text><text x="522" y="195">tracking.js</text>
+<text x="522" y="215" fill="#59636E">Needs internet</text><text x="522" y="229" fill="#59636E">each time the page loads</text></g>
+<g stroke="#57606A" stroke-width="1.6" fill="none"><path d="M204 46 L258 46" marker-end="url(#ah)"/>
+<path d="M357 100 L357 132" marker-end="url(#ah)"/><path d="M452 192 L506 192" marker-end="url(#ah)"/></g>
+<path d="M262 226 L208 226" stroke="#00A86B" stroke-width="1.8" fill="none" marker-end="url(#ahg)"/>
+<g font-size="9.5" font-weight="700">
+<circle cx="231" cy="34" r="8" fill="#1F2328"/><text x="231" y="37.5" fill="#fff" text-anchor="middle">1</text>
+<circle cx="371" cy="116" r="8" fill="#1F2328"/><text x="371" y="119.5" fill="#fff" text-anchor="middle">2</text>
+<circle cx="479" cy="180" r="8" fill="#1F2328"/><text x="479" y="183.5" fill="#fff" text-anchor="middle">3</text>
+<circle cx="235" cy="214" r="8" fill="#00A86B"/><text x="235" y="217.5" fill="#fff" text-anchor="middle">4</text></g>
+<g font-size="8.5" fill="#59636E"><text x="231" y="60" text-anchor="middle">HTTPS</text><text x="383" y="119">HTML into WebView</text>
+<text x="479" y="206" text-anchor="middle">load scripts</text><text x="235" y="242" fill="#007A4E" text-anchor="middle">postMessage</text></g>
+</g>
+<g font-size="9.2" fill="#1F2328" style="white-space:pre">
+<text x="16" y="291"><tspan font-weight="700">1</tspan> app requests /eyetracker over HTTPS  ·  <tspan font-weight="700">2</tspan> tracker HTML is loaded into the hidden WebView  ·  <tspan font-weight="700">3</tspan> page loads MediaPipe / tracking.js from jsDelivr</text>
+<text x="16" y="307"><tspan font-weight="700" fill="#007A4E">4</tspan> gaze {type:'gaze', x, y, ear, eyesOpen} is posted back to the app  ·  <tspan fill="#59636E">Apple Eye Tracking mode (iOS) does not use this path.</tspan></text>
+</g>
+</svg>

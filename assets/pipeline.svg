@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="340" viewBox="0 0 1600 340" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1600" height="340" fill="#FFFFFF"/>
+<rect x="16" y="16" width="1568" height="308" rx="22" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="2"/>
+<text x="40" y="52" font-size="22" font-weight="700" fill="#1F2328">From a look to a spoken phrase</text>
+<text x="1560" y="52" font-size="17" fill="#59636E" text-anchor="end">camera tracking mode</text>
+<rect x="40" y="70" width="216" height="232" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="2"/>
+<rect x="40" y="70" width="216" height="9" rx="4" fill="#4FC3F7"/>
+<circle cx="148.0" cy="116" r="19" fill="#4FC3F7"/>
+<text x="148.0" y="123" font-size="19" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="148.0" y="168" font-size="24" font-weight="700" fill="#1F2328" text-anchor="middle">Camera</text>
+<text x="148.0" y="202" font-size="18.5" fill="#444C56" text-anchor="middle">Front camera</text>
+<text x="148.0" y="227" font-size="18.5" fill="#444C56" text-anchor="middle">in a hidden</text>
+<text x="148.0" y="252" font-size="18.5" fill="#444C56" text-anchor="middle">WebView</text>
+<path d="M264 186.0 h23" stroke="#8C959F" stroke-width="3" fill="none"/><path d="M287 178.0 l12 8 l-12 8 z" fill="#8C959F"/>
+<rect x="301" y="70" width="216" height="232" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="2"/>
+<rect x="301" y="70" width="216" height="9" rx="4" fill="#9575CD"/>
+<circle cx="409.0" cy="116" r="19" fill="#9575CD"/>
+<text x="409.0" y="123" font-size="19" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="409.0" y="168" font-size="24" font-weight="700" fill="#1F2328" text-anchor="middle">Landmarks</text>
+<text x="409.0" y="202" font-size="18.5" fill="#444C56" text-anchor="middle">MediaPipe Face Mesh,</text>
+<text x="409.0" y="227" font-size="18.5" fill="#444C56" text-anchor="middle">478 points,</text>
+<text x="409.0" y="252" font-size="18.5" fill="#444C56" text-anchor="middle">iris refined</text>
+<path d="M525 186.0 h23" stroke="#8C959F" stroke-width="3" fill="none"/><path d="M548 178.0 l12 8 l-12 8 z" fill="#8C959F"/>
+<rect x="562" y="70" width="216" height="232" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="2"/>
+<rect x="562" y="70" width="216" height="9" rx="4" fill="#9575CD"/>
+<circle cx="670.0" cy="116" r="19" fill="#9575CD"/>
+<text x="670.0" y="123" font-size="19" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="670.0" y="168" font-size="24" font-weight="700" fill="#1F2328" text-anchor="middle">3D gaze</text>
+<text x="670.0" y="202" font-size="18.5" fill="#444C56" text-anchor="middle">Head pose +</text>
+<text x="670.0" y="227" font-size="18.5" fill="#444C56" text-anchor="middle">eye sphere →</text>
+<text x="670.0" y="252" font-size="18.5" fill="#444C56" text-anchor="middle">yaw / pitch</text>
+<path d="M786 186.0 h23" stroke="#8C959F" stroke-width="3" fill="none"/><path d="M809 178.0 l12 8 l-12 8 z" fill="#8C959F"/>
+<rect x="823" y="70" width="216" height="232" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="2"/>
+<rect x="823" y="70" width="216" height="9" rx="4" fill="#FFB74D"/>
+<circle cx="931.0" cy="116" r="19" fill="#FFB74D"/>
+<text x="931.0" y="123" font-size="19" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="931.0" y="168" font-size="24" font-weight="700" fill="#1F2328" text-anchor="middle">Screen point</text>
+<text x="931.0" y="202" font-size="18.5" fill="#444C56" text-anchor="middle">Centre-locked linear</text>
+<text x="931.0" y="227" font-size="18.5" fill="#444C56" text-anchor="middle">map (±15° yaw,</text>
+<text x="931.0" y="252" font-size="18.5" fill="#444C56" text-anchor="middle">±5° pitch)</text>
+<text x="931.0" y="277" font-size="18.5" fill="#444C56" text-anchor="middle">+ smoothing</text>
+<path d="M1047 186.0 h23" stroke="#8C959F" stroke-width="3" fill="none"/><path d="M1070 178.0 l12 8 l-12 8 z" fill="#8C959F"/>
+<rect x="1084" y="70" width="216" height="232" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="2"/>
+<rect x="1084" y="70" width="216" height="9" rx="4" fill="#00A86B"/>
+<circle cx="1192.0" cy="116" r="19" fill="#00A86B"/>
+<text x="1192.0" y="123" font-size="19" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="1192.0" y="168" font-size="24" font-weight="700" fill="#1F2328" text-anchor="middle">Select</text>
+<text x="1192.0" y="202" font-size="18.5" fill="#444C56" text-anchor="middle">Dwell ring or</text>
+<text x="1192.0" y="227" font-size="18.5" fill="#444C56" text-anchor="middle">intentional blink</text>
+<path d="M1308 186.0 h23" stroke="#8C959F" stroke-width="3" fill="none"/><path d="M1331 178.0 l12 8 l-12 8 z" fill="#8C959F"/>
+<rect x="1345" y="70" width="216" height="232" rx="14" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="2"/>
+<rect x="1345" y="70" width="216" height="9" rx="4" fill="#D32F2F"/>
+<circle cx="1453.0" cy="116" r="19" fill="#D32F2F"/>
+<text x="1453.0" y="123" font-size="19" font-weight="800" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="1453.0" y="168" font-size="24" font-weight="700" fill="#1F2328" text-anchor="middle">Speak</text>
+<text x="1453.0" y="202" font-size="18.5" fill="#444C56" text-anchor="middle">Device voice,</text>
+<text x="1453.0" y="227" font-size="18.5" fill="#444C56" text-anchor="middle">English or Bangla,</text>
+<text x="1453.0" y="252" font-size="18.5" fill="#444C56" text-anchor="middle">replay available</text>
+</svg>
