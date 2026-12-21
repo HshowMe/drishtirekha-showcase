@@ -186,7 +186,6 @@ More detail: [docs/architecture.md](docs/architecture.md).
 
 **Hashem Bin Sumait**: developer.
 
-Contact: _to be added_
 
 ## Disclaimer
 
