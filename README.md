@@ -4,7 +4,7 @@
 
 <br>
 
-<img alt="Status: research prototype" src="https://img.shields.io/badge/status-research%20prototype-FFC145?style=for-the-badge&labelColor=E6EAEE&color=FFC145">
+<img alt="Status: active research and development" src="https://img.shields.io/badge/status-active%20development-00A86B?style=for-the-badge&labelColor=E6EAEE&color=00A86B">
 <img alt="Not a medical device" src="https://img.shields.io/badge/not%20a-medical%20device-D32F2F?style=for-the-badge&labelColor=E6EAEE">
 <img alt="Platforms: iOS, Android, Web" src="https://img.shields.io/badge/platforms-iOS%20%C2%B7%20Android%20%C2%B7%20Web-00A86B?style=for-the-badge&labelColor=E6EAEE">
 <img alt="Languages: English and Bangla" src="https://img.shields.io/badge/languages-English%20%C2%B7%20Bangla-9575CD?style=for-the-badge&labelColor=E6EAEE">
@@ -16,8 +16,8 @@
 </div>
 
 > [!IMPORTANT]
-> **DrishtiRekha is a research prototype. It is not a medical device and is not validated for clinical use.**
-> It helps someone communicate; it does not replace a caregiver, a call button or emergency services. Gaze accuracy depends on lighting, camera and head position, and has not been measured in a formal study.
+> **DrishtiRekha is an ongoing research and development project. It is not a medical device and has not been validated for clinical use.**
+> The project explores accessible, computer vision-based communication technologies. It is intended to support communication, not replace a caregiver, a call button or emergency services. Gaze accuracy depends on lighting, camera and head position, and formal performance evaluation remains an important research objective.
 
 ---
 
@@ -157,9 +157,9 @@ More detail: [docs/architecture.md](docs/architecture.md).
 | Gaze smoothing | 10-frame average, EMA α 0.22 | Tracking mode | Off until chosen |
 | Language | English (Bangla in settings) | Speech rate | 0.85 |
 
-## Status & roadmap
+## Development Status & Research Roadmap
 
-| ✅ Available today | 🧭 Roadmap (from the project plan) |
+| ✅ Current Implementation | 🧭 Ongoing Development & Research Directions |
 | --- | --- |
 | Three tracking modes: Apple, camera, off | Editable phrases, favorites and most-used first |
 | MediaPipe 3D gaze with automatic calibration | Offline Bangla and English speech (Coqui TTS was planned) |
@@ -169,7 +169,7 @@ More detail: [docs/architecture.md](docs/architecture.md).
 | Settings: language, dwell time, tracking mode, recalibration, speak on select, haptics | Testing with real users across lighting conditions, with measured accuracy |
 | Web mode: mouse as gaze | |
 
-**Honest limits.** Camera mode currently needs a reachable HTTPS server for the tracker page and the jsDelivr CDN for MediaPipe and tracking.js; it does not work offline today. Apple Eye Tracking mode and speech do not use that path. Gaze accuracy has not been measured in a formal study. Bangla voice quality depends on the `bn-BD` voices installed on the device. Full list: [docs/roadmap.md](docs/roadmap.md).
+**Current technical considerations.** Camera-based tracking currently requires a reachable HTTPS server for the tracker page and the jsDelivr CDN for MediaPipe and tracking.js. Offline operation and local model integration are ongoing development objectives. Apple Eye Tracking mode and speech do not depend on this camera-tracking infrastructure. Formal gaze accuracy evaluation across different lighting conditions, camera configurations and user characteristics remains an important research direction. Bangla voice quality depends on the `bn-BD` voices available on the device. Full development roadmap: [docs/roadmap.md](docs/roadmap.md).
 
 ## Documentation
 
@@ -182,9 +182,36 @@ More detail: [docs/architecture.md](docs/architecture.md).
 | [Phrases & languages](docs/phrases-and-languages.md) | Categories, phrase format, Bangla text, speech settings |
 | [Roadmap](docs/roadmap.md) | Status, open work, known limits |
 
-## Project origin & contact
+## Project Origin, Development Team & Academic Supervision
+## Project Origin
 
-**Hashem Bin Sumait**: developer.
+DrishtiRekha originated as an initiative to explore accessible, computer vision-based communication technologies for individuals with severe motor impairments. The project focuses on developing an affordable, eye-controlled communication system using readily available smartphone hardware, with particular consideration for accessibility and bilingual communication in the Bangladeshi context.
+
+The initiative brings together research and development in artificial intelligence, computer vision, mathematical methods, and software engineering to advance accessible human-computer interaction.
+
+Founders & Development Team
+
+**Md Mashrur Islam** — Co-Founder, Technical Lead & AI Researcher.
+
+Research and technical leadership in computer vision, gaze estimation, machine learning, and accessible AI systems, alongside the development of the project's technical direction and architecture.
+
+**Hashem Bin Sumait M.A.** — Co-Founder & Lead Software Developer.
+
+Software architecture, application development, system integration, and implementation of the DrishtiRekha platform.
+
+Academic Supervision
+
+**Yuri Ivanskiy** — Candidate of Physical and Mathematical Sciences, Associate Professor, Department of Economic Cybernetics.
+
+Contact
+
+For academic collaboration, research inquiries, technical discussions, or project-related correspondence:
+
+**Md Mashrur Islam**
+
+Email: **m.mashrur.islam@gmail.com**
+
+Institutional affiliation: Saint Petersburg State University, Faculty of Mathematics and Mechanics, Saint Petersburg, Russia.
 
 
 ## Disclaimer
